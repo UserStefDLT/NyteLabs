@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="https://raw.githubusercontent.com/UserStefDLT/WebResources/master/Images/icon_st.png">
-    <title>NyteLabs_Template_12 | NyteLabs</title>
+    <title>Slide | NyteLabs</title>
     <link rel="stylesheet" href="../../../stylesheets/start.css">
     <link rel="stylesheet" href="../../../stylesheets/labst.css">
     <link rel="stylesheet" href="../../../stylesheets/logo.css">
@@ -167,6 +167,24 @@ outline-offset: 2px;
 .bg-arrow-r {background: var(--bg-r-arrow);}
 .bg-arrow-dn {background: var(--bg-dn-arrow);}
 
+.player-xy {
+    --pxy-x: 0;
+    --pxy-y: 0;
+    position: absolute;
+    left: 2px; top: 2px;
+    left: var(--tile-m); top: var(--tile-m);
+    width: var(--tile-sz);
+    height: var(--tile-sz);
+    --yt: calc(var(--pxy-y) * var(--tile-space));
+    --xt: calc(var(--pxy-x) * var(--tile-space));
+    outline: 1px dashed #ff0;
+    outline: 2px dashed #fff;
+    transform: translateX(var(--xt)) translateY(var(--yt));
+    transition: transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
+    z-index: 99;
+
+}
+
 </style>
 
     <link rel="stylesheet" href="../../../stylesheets/settings2.css">
@@ -234,6 +252,8 @@ outline-offset: 2px;
 <div class="tile" id="y2,x0" data-val="0" data-y="2" data-x="0" data-hue="0" style="--hue: 0; --x-off: 0; --y-off: 2;"></div>
 <div class="tile" id="y2,x1" data-val="0" data-y="2" data-x="1" data-hue="0" style="--hue: 0; --x-off: 1; --y-off: 2;"></div>
 <div class="tile" id="y2,x2" data-val="0" data-y="2" data-x="2" data-hue="0" style="--hue: 0; --x-off: 2; --y-off: 2;"></div>
+
+<div id="Pxy" class="player-xy"></div>
 
 </div>
 
@@ -356,6 +376,10 @@ outline-offset: 2px;
     let smap = {
         h: 3,
         w: 3,
+        player: {
+            x: 0,
+            y: 0,
+        },
     }
 
     function randomVal(r = 10, b = 0){
@@ -512,7 +536,47 @@ outline-offset: 2px;
         playSoundSwapX(a.x);
     }
 
+    function UpdatePxy(){
+        let pxy = document.getElementById("Pxy");
+        pxy.style = `--pxy-x: ${smap.player.x}; --pxy-y: ${smap.player.y};`;
+    }
+    function MovePxy(x,y){
+        console.log(`MovePxy(${x},${y})`);
+        smap.player.x += x;
+        smap.player.y += y;
+
+        if(smap.player.x >= smap.w) {smap.player.x -= smap.w;}
+        if(smap.player.y >= smap.h) {smap.player.y -= smap.h;}
+        if(smap.player.x < 0) {smap.player.x += smap.w;}
+        if(smap.player.y < 0) {smap.player.y += smap.h;}
+        UpdatePxy();
+    }
+
     /* ─── Events ─── */
+    window.addEventListener("keydown", function (event) {
+        // if(event.key == 'Escape') {q();}
+        // if(s.q){console.log(`→ %ckey: %c${event.key}%c | keyCode: %c${event.keyCode}`, logSty.c, logSty.keyStyle, logSty.c, logSty.keyCodeStyle);}
+        if(!s.q){
+            // if(event.key == ' ' || event.key == 'Enter') {pause();}
+            // if(event.key == '`') {openS();}
+            // // if(event.key == 'CapsLock') {lockKeys();}
+            // if(event.key == 'CapsLock') {s.lockKeys = !s.lockKeys;}
+            // if(!s.lockKeys){
+            //     if(event.key == 'l' || event.key == 'L') {toggleLog();}
+            //     // if(event.key == 'i' || event.key == 'I') {toggleTags();}
+            //     // if(event.key == 'w' || event.key == 'W') {MovePxy(0,-1);}
+            // }
+            if(event.key == 'w' || event.key == 'W') {MovePxy(0,-1);}
+            if(event.key == 'a' || event.key == 'A') {MovePxy(-1,0);}
+            if(event.key == 's' || event.key == 'S') {MovePxy(0,1);}
+            if(event.key == 'd' || event.key == 'D') {MovePxy(1,0);}
+
+            if(event.key == 'ArrowUp') {SlideRowCol(8,smap.player.x);}
+            if(event.key == 'ArrowLeft') {SlideRowCol(4,smap.player.y);}
+            if(event.key == 'ArrowDown') {SlideRowCol(2,smap.player.x);}
+            if(event.key == 'ArrowRight') {SlideRowCol(6,smap.player.y);}
+        }
+    });
     function updateSettings(){
         s.h = window.innerHeight;
         s.w = window.innerWidth;
@@ -565,7 +629,7 @@ outline-offset: 2px;
     /* Version Log:
     [index-nds-00]: Default Template.
     [index-nds-01]: Slides with a 3 by 3.
-    [index-nds-02]: 
+    [index-nds-02]: Slides with arrow buttons and with keyboard. (WASD moves the player, arrows slide the rows and columns.)
     [index-nds-03]: 
     [index-nds-04]: 
     [index-nds-05]: 
