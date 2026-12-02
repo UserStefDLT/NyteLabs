@@ -175,14 +175,70 @@ outline-offset: 2px;
     left: var(--tile-m); top: var(--tile-m);
     width: var(--tile-sz);
     height: var(--tile-sz);
+
+    height: var(--grid-sz);
+    width: var(--grid-sz);
     --yt: calc(var(--pxy-y) * var(--tile-space));
     --xt: calc(var(--pxy-x) * var(--tile-space));
-    outline: 1px dashed #ff0;
-    outline: 2px dashed #fff;
-    transform: translateX(var(--xt)) translateY(var(--yt));
+    /* outline: 1px dashed #ff0; */
+    /* outline: 2px dashed #fff; */
+    /* transform: translateX(var(--xt)) translateY(var(--yt)); */
     transition: transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
     z-index: 99;
+    
+}
 
+.player-xy::before,
+.player-xy::after {
+    --yt1: calc((var(--pxy-y) - 1) * var(--tile-space) * -1);
+    --xt1: calc((var(--pxy-x) - 1) * var(--tile-space) * -1);
+    --yt-1: calc((var(--pxy-y) - 1) * var(--tile-space) * -1);
+    --xt-1: calc((var(--pxy-x) - 1) * var(--tile-space) * -1);
+    --yt-1: calc((var(--pxy-y)) * var(--tile-space) * -1);
+    --xt-1: calc((var(--pxy-x)) * var(--tile-space) * -1);
+    /* --yt-1: calc((var(--pxy-y)) * var(--tile-space) * -1); */
+    /* --xt-1: calc((var(--pxy-x)) * var(--tile-space) * -1); */
+    content: "";
+    box-sizing: border-box;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    border: 2px dashed #fff;
+    /* box-shadow: inset 0px 0px 0px 2px #3333; */
+    transition: transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
+    transition: transform 200ms ease-in-out;
+}
+.player-xy::before {
+    /* -- */
+    height: var(--tile-sz);
+    width: calc(var(--tile-sz) * var(--count-x));
+    width: calc(var(--tile-space) * var(--tile-count) + var(--tile-m) * 2);
+    width: calc(var(--tile-space) * var(--tile-count));
+    width: calc(var(--tile-sz) * var(--tile-count) + var(--tile-m) * 4);
+    /* border-top: 2px dashed #fff; */
+    /* border-bottom: 2px dashed #fff; */
+    border-left: 0px;
+    border-right: 0px;
+    box-shadow: inset 0px 1px 0px 0px #000, inset 0px -1px 0px 0px #000;
+    transform: translateX(calc(-50% + var(--xt-1))) translateY(calc(-50% + var(--yt)));
+    transform: translateX(calc(-0% + var(--xt-1))) translateY(calc(-34% + var(--yt)));
+    transform: translateX(var(--xt-1));
+    transform: translateY(var(--yt));
+}
+.player-xy::after {
+    /* || */
+    height: calc(var(--tile-sz) * var(--count-y));
+    height: calc(var(--tile-space) * var(--tile-count) + var(--tile-m) * 2);
+    height: calc(var(--tile-space) * var(--tile-count));
+    height: calc(var(--tile-sz) * var(--tile-count) + var(--tile-m) * 4);
+    width: var(--tile-sz);
+    border-top: 0px;
+    border-bottom: 0px;
+    box-shadow: inset 1px 0px 0px 0px #000, inset -1px 0px 0px 0px #000;
+    transform: translateX(calc(-50% + var(--xt))) translateY(calc(-50% + var(--yt-1)));
+    transform: translateX(calc(-34% + var(--xt))) translateY(calc(-0% + var(--yt-1)));
+    transform: translateY(var(--yt-1));
+    transform: translateX(var(--xt));
 }
 
 </style>
