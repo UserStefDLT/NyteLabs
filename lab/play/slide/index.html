@@ -157,7 +157,7 @@ outline-offset: 2px;
     transform: translateX(var(--xt)) translateY(var(--yt));
     transition: transform 50ms ease-in-out;
     transition: transform 200ms ease-in-out;
-    transition: transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
+    transition: transform 100ms ease-in-out, box-shadow 100ms ease-in-out;
 
     font-size: calc(var(--tile-sz) * 0.5);
     font-weight: bold;
@@ -183,7 +183,7 @@ outline-offset: 2px;
     /* outline: 1px dashed #ff0; */
     /* outline: 2px dashed #fff; */
     /* transform: translateX(var(--xt)) translateY(var(--yt)); */
-    transition: transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
+    transition: transform 100ms ease-in-out, box-shadow 100ms ease-in-out;
     z-index: 99;
     
 }
@@ -206,7 +206,7 @@ outline-offset: 2px;
     border: 2px dashed #fff;
     /* box-shadow: inset 0px 0px 0px 2px #3333; */
     transition: transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
-    transition: transform 200ms ease-in-out;
+    transition: transform 100ms ease-in-out;
 }
 .player-xy::before {
     /* -- */
@@ -297,19 +297,20 @@ outline-offset: 2px;
 
 <div class="grid">
 
-<div class="tile" id="y0,x0" data-val="0" data-y="0" data-x="0" data-hue="0" style="--hue: 0; --x-off: 0; --y-off: 0;"></div>
-<div class="tile" id="y0,x1" data-val="0" data-y="0" data-x="1" data-hue="0" style="--hue: 0; --x-off: 1; --y-off: 0;"></div>
-<div class="tile" id="y0,x2" data-val="0" data-y="0" data-x="2" data-hue="0" style="--hue: 0; --x-off: 2; --y-off: 0;"></div>
+<div class="tile" id="y0,x0" data-val="0" data-y="0" data-x="0" data-hue="330" style="--hue: 330; --x-off: 0; --y-off: 0;"></div>
+<div class="tile" id="y0,x1" data-val="0" data-y="0" data-x="1" data-hue="60" style="--hue: 60; --x-off: 1; --y-off: 0;"></div>
+<div class="tile" id="y0,x2" data-val="0" data-y="0" data-x="2" data-hue="180" style="--hue: 180; --x-off: 2; --y-off: 0;"></div>
 
-<div class="tile" id="y1,x0" data-val="0" data-y="1" data-x="0" data-hue="180" style="--hue: 180; --x-off: 0; --y-off: 1;"></div>
-<div class="tile" id="y1,x1" data-val="0" data-y="1" data-x="1" data-hue="180" style="--hue: 180; --x-off: 1; --y-off: 1;"></div>
+<div class="tile" id="y1,x0" data-val="0" data-y="1" data-x="0" data-hue="330" style="--hue: 330; --x-off: 0; --y-off: 1;"></div>
+<div class="tile" id="y1,x1" data-val="0" data-y="1" data-x="1" data-hue="60" style="--hue: 60; --x-off: 1; --y-off: 1;"></div>
 <div class="tile" id="y1,x2" data-val="0" data-y="1" data-x="2" data-hue="180" style="--hue: 180; --x-off: 2; --y-off: 1;"></div>
 
-<div class="tile" id="y2,x0" data-val="0" data-y="2" data-x="0" data-hue="0" style="--hue: 0; --x-off: 0; --y-off: 2;"></div>
-<div class="tile" id="y2,x1" data-val="0" data-y="2" data-x="1" data-hue="0" style="--hue: 0; --x-off: 1; --y-off: 2;"></div>
-<div class="tile" id="y2,x2" data-val="0" data-y="2" data-x="2" data-hue="0" style="--hue: 0; --x-off: 2; --y-off: 2;"></div>
+<div class="tile" id="y2,x0" data-val="0" data-y="2" data-x="0" data-hue="330" style="--hue: 330; --x-off: 0; --y-off: 2;"></div>
+<div class="tile" id="y2,x1" data-val="0" data-y="2" data-x="1" data-hue="60" style="--hue: 60; --x-off: 1; --y-off: 2;"></div>
+<div class="tile" id="y2,x2" data-val="0" data-y="2" data-x="2" data-hue="180" style="--hue: 180; --x-off: 2; --y-off: 2;"></div>
 
-<div id="Pxy" class="player-xy"></div>
+<!-- <div id="Pxy" class="player-xy"></div> -->
+<div id="Pxy" class="player-xy" style="--pxy-x: 1; --pxy-y: 1;"></div>
 
 </div>
 
@@ -433,8 +434,8 @@ outline-offset: 2px;
         h: 3,
         w: 3,
         player: {
-            x: 0,
-            y: 0,
+            x: 1,
+            y: 1,
         },
     }
 
@@ -552,7 +553,7 @@ outline-offset: 2px;
                 e.dataset.y = `${ny}`;
                 e.dataset.x = `${nx}`;
                 e.style = `--hue: ${e.dataset.hue}; --x-off: ${nx}; --y-off: ${ny};`;
-            }, 100);
+            }, 10);
         }
     }
     function EventGiver(){
@@ -564,6 +565,18 @@ outline-offset: 2px;
         }
     }
 
+    function RandomSlide(n = 3){
+        // let d = [2,4,6,8];
+        // let xy = [0,1,2];
+
+        for (let i = 0; i < n; i++) {
+            let d = (Math.floor(Math.random() *4) + 1) * 2;
+            let xy = Math.floor(Math.random() *3);
+            setTimeout(() => {
+                SlideRowCol(d,xy);
+            }, 20*i);
+        }
+    }
 
     /* Referencia */ 
     function SwapTiles(a,b){
@@ -681,6 +694,7 @@ outline-offset: 2px;
         // start();
         // update();
         EventGiver();
+        RandomSlide(5);
     });
     /* Version Log:
     [index-nds-00]: Default Template.
@@ -697,6 +711,34 @@ outline-offset: 2px;
     [index-nds-11]: 
     [index-nds-12]: 
     
+    */
+/*
+ [✓, ✗, ⋯, •]
+ ─────────────── 
+ 0+1→9
+ │─└┴┘├┼┤┌┬┐
+   ╙╨╜╟╫╢╓╥╖
+   ╘╧╛╞╪╡╒╤╕
+ ║═╚╩╝╠╬╣╔╦╗
+ ─────────────── 
+*/
+    /*
+    Notes:
+    •> levels can be done in the following way:
+    └─ level 1: a single different tile.
+    └─ level 2-4: 2-4 tiles of a second color. 
+    └─ level 5-7: 2-3 tiles of a second color and 2-3 tiles of a third color.
+    └─ level 8: 
+    └─ level _:  
+
+lvl[1]: [[0,0,0],[0,1,0],[0,0,0]],
+lvl[2]: [[0,0,0],[1,0,1],[0,0,0]],
+lvl[3]: [[0,1,0],[0,1,0],[0,1,0]],
+lvl[4]: [[0,1,0],[1,0,1],[0,1,0]],
+lvl[5]: [[0,1,0],[2,0,2],[0,1,0]],
+lvl[6]: [[0,1,0],[2,1,2],[0,1,0]],
+lvl[7]: [[0,1,2],[0,1,2],[0,1,2]],
+lvl[8]: [[3,1,2],[0,1,2],[0,1,2]],
     */
 
 
