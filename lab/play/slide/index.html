@@ -548,12 +548,16 @@ outline-offset: 2px;
             if(nx < 0) {nx += smap.w;}
             if(ny < 0) {ny += smap.h;}
 
-            setTimeout(() => {
-                e.id = `y${ny},x${nx}`;
-                e.dataset.y = `${ny}`;
-                e.dataset.x = `${nx}`;
-                e.style = `--hue: ${e.dataset.hue}; --x-off: ${nx}; --y-off: ${ny};`;
-            }, 10);
+            e.id = `y${ny},x${nx}`;
+            e.dataset.y = `${ny}`;
+            e.dataset.x = `${nx}`;
+            e.style = `--hue: ${e.dataset.hue}; --x-off: ${nx}; --y-off: ${ny};`;
+            // setTimeout(() => {
+            //     e.id = `y${ny},x${nx}`;
+            //     e.dataset.y = `${ny}`;
+            //     e.dataset.x = `${nx}`;
+            //     e.style = `--hue: ${e.dataset.hue}; --x-off: ${nx}; --y-off: ${ny};`;
+            // }, 10);
         }
     }
     function EventGiver(){
@@ -572,9 +576,10 @@ outline-offset: 2px;
         for (let i = 0; i < n; i++) {
             let d = (Math.floor(Math.random() *4) + 1) * 2;
             let xy = Math.floor(Math.random() *3);
-            setTimeout(() => {
-                SlideRowCol(d,xy);
-            }, 20*i);
+            SlideRowCol(d,xy);
+            // setTimeout(() => {
+            //     SlideRowCol(d,xy);
+            // }, 10*i);
         }
     }
 
@@ -694,14 +699,14 @@ outline-offset: 2px;
         // start();
         // update();
         EventGiver();
-        RandomSlide(5);
+        // RandomSlide(5);
     });
     /* Version Log:
     [index-nds-00]: Default Template.
     [index-nds-01]: Slides with a 3 by 3.
     [index-nds-02]: Slides with arrow buttons and with keyboard. (WASD moves the player, arrows slide the rows and columns.)
     [index-nds-03]: 
-    [index-nds-04]: 
+    [index-nds-04]: Randomizer works.
     [index-nds-05]: 
     [index-nds-06]: 
     [index-nds-07]: 

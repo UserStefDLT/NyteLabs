@@ -26,10 +26,10 @@
 
         --tile-sz: 24px;
         --tile-sz: 36px;
-        --tile-sz: 32px;
+        /* --tile-sz: 32px; */
         --tile-m: 2px;
         --tile-space: calc(var(--tile-sz) + var(--tile-m) * 2);
-        --tile-count: 12;
+        --tile-count: 10;
         --grid-sz: calc(var(--tile-space) * var(--tile-count));
     }
     /* [data-val="⭐️"]{--hue: 60;}
@@ -1479,11 +1479,11 @@ function SelectingTile(et){
         mgrid.classList.toggle("grabbing");
         CountMoves();
         FindFoxes();
-        // if(BagOfFoxes.length > 0){
-        //     setTimeout(() => {
-        //         CallTheFoxes();
-        //     }, 3000);
-        // }
+        if(BagOfFoxes.length > 0){
+            setTimeout(() => {
+                CallTheFoxes();
+            }, 1000);
+        }
     }
 }
 
@@ -1694,10 +1694,14 @@ function AddingGridEvents(){
 }
 
 function UpdateTileSizes(){
-    s.tile.h = 32;
-    s.tile.w = 32;
-    s.tile.sz = 32;
-    s.tile.sz2 = 16;
+    // s.tile.h = 32;
+    // s.tile.w = 32;
+    // s.tile.sz = 32;
+    // s.tile.sz2 = 16;
+    s.tile.h = 36;
+    s.tile.w = 36;
+    s.tile.sz = 36;
+    s.tile.sz2 = 18;
     s.tile.margin = 2;
     s.grid.mousetracking = true;
 }
@@ -1747,9 +1751,9 @@ function UpdateTileSizes(){
 
     // gameStats: gs
     const gs = {
-        h: 12,
-        w: 12,
-        len: 12,
+        h: 10,
+        w: 10,
+        len: 10,
         map: [],
         score: 0,
         moves: 0,
