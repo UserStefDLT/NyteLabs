@@ -20,15 +20,80 @@
     </style>
 <style>
     :root {
+        --code-bg: #171717;
+        
         --css-property: hsl(201, 98%, 72%);
         --css-color: hsl(17, 54%, 60%);
         --css-function: hsl(60, 50%, 70%);
         --css-number: hsl(99, 40%, 70%);
         --css-parenthesis: hsl(305, 65%, 65%);
         --css-comment: hsl(101, 29%, 47%);
+        
+        --css-property: #72cdfe;
+        --css-color: #d08162;
+        --css-function: #d9d98c;
+        --css-number: #a9d194;
+        --css-parenthesis: #e06cd6;
+        --css-comment: #6b9b55;
+        
+        --html-tag: #86cf86;
+        --css-class: #e0b97f;
+        --css-value: #ef8773;
+        
+        /* --js-type: #569CD5;
+        --js-var: #57a3f8;
+        --js-method: #ad80d7;
+        --js-number: #a9d194;
+        --js-par0: #B267E6;
+        --js-par1: #0078d4;
+        --js-par2: #ffcc06;
+        --js-comment: #777;
+         */
+        
+        --code-bg: #121314;
+        --js-type: #4b92cb;
+        --js-const: #65bff4;
+        --js-var: #fff;
+        --js-console: #65bff4;
+        --js-method: #c69eeb;
+        --js-number: #a9d194;
+        
+        --js-par0: #cc70dc;
+        --js-par1: #008af4;
+        --js-par2: #ffcc06;
 
-        --js-var: #000;
+        --js-comment: #919599;
+        
+        /* --js-var: #000; */
+
     }
+
+    .js-type{--c: var(--js-type); color: var(--js-type);}
+    .js-var{--c: var(--js-var); color: var(--js-var);}
+    .js-const{--c: var(--js-const); color: var(--js-const);}
+    .js-console{--c: var(--js-console); color: var(--js-console);}
+    .js-method{--c: var(--js-method); color: var(--js-method);}
+    .js-number{--c: var(--js-number); color: var(--js-number);}
+    .js-par0{--c: var(--js-par0); color: var(--js-par0);}
+    .js-par1{--c: var(--js-par1); color: var(--js-par1);}
+    .js-par2{--c: var(--js-par2); color: var(--js-par2);}
+    .js-comment{--c: var(--js-comment); color: var(--js-comment);}
+    code {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        flex-direction: column;
+        background-color: var(--code-bg);
+        padding: 1rem;
+        /* margin-left: 4.5rem; */
+    }
+    code p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 2px;
+    }
+
     .class {}
         .grid, .row, .tile {
         display: flex;
@@ -52,6 +117,10 @@
         outline: 1px dashed #2228;
     }
 </style>
+<script>
+    var s = {};
+    var s = 0;
+</script>
     <link rel="stylesheet" href="../../../stylesheets/settings2.css">
     <link rel="stylesheet" href="../../../stylesheets/end.css">
 </head>
@@ -92,6 +161,84 @@
         <h3 class="shelf-title">Array methods</h3>
         <div id="display">
 
+        <code style="margin-left: 4.5rem;">
+            <p>
+                <span class="js-type">const</span>&nbsp
+                <span class="js-const">a</span>&nbsp=&nbsp 
+                <span class="js-par0">[</span>
+                <span class="js-number">1</span>,
+                <span class="js-number">2</span>,
+                <span class="js-number">3</span>
+                <span class="js-par0">]</span>;
+            </p>
+            <p>
+                <span class="js-const">a</span>.
+                <span class="js-method">push</span>
+                <span class="js-par0">(</span>
+                <span class="js-const">a</span>.
+                <span class="js-method">shift</span>
+                <span class="js-par1">()</span>
+                <span class="js-par0">)</span>;
+            </p>
+            <p>
+                <span class="js-console">console</span>.
+                <span class="js-method">log</span>
+                <span class="js-par0">(</span>
+                <span class="js-const">a</span>
+                <span class="js-par0">)</span>;
+            </p>
+            <p>
+                <span class="js-comment">>> [2,3,1];</span>
+            </p>
+
+
+        </code>
+
+        <!-- 
+        const b = [1,2,3];
+        b.unshift(b.pop());
+        console.log(b);
+        // >> [3,1,2];
+        -->
+        <code style="margin-left: 4.5rem;">
+            <p>
+                <span class="js-type">const</span>&nbsp
+                <span class="js-const">b</span>&nbsp=&nbsp 
+                <span class="js-par0">[</span>
+                <span class="js-number">1</span>,
+                <span class="js-number">2</span>,
+                <span class="js-number">3</span>
+                <span class="js-par0">]</span>;
+            </p>
+            <p>
+                <span class="js-const">b</span>.
+                <span class="js-method">unshift</span>
+                <span class="js-par0">(</span>
+                <span class="js-const">b</span>.
+                <span class="js-method">pop</span>
+                <span class="js-par1">()</span>
+                <span class="js-par0">)</span>;
+            </p>
+            <p>
+                <span class="js-console">console</span>.
+                <span class="js-method">log</span>
+                <span class="js-par0">(</span>
+                <span class="js-const">b</span>
+                <span class="js-par0">)</span>;
+            </p>
+            <p>
+                <span class="js-comment">>> [3,1,2];</span>
+            </p>
+
+        </code>
+
+
+        <code>
+            <p>const b = [1,2,3];</p>
+            <p>b.unshift(b.pop());</p>
+            <p>console.log(b);</p>
+            <p>>> [3,1,2];</p>
+        </code>
         </div>
     </div>
     <!-- <canvas id="canvas"></canvas> -->
@@ -198,6 +345,34 @@
 <script>
 
     /*
+    --html-tag: #86cf86;
+    --css-class: #e0b97f;
+    --css-value: #ef8773;
+    --css-number: #a9d194;
+
+    --js-type: #569CD5;
+    --js-var: #57a3f8;
+    --js-method: #ad80d7;
+    --js-number: #a9d194;
+    --js-par9: #ffcc06;
+    --js-par0: #B267E6;
+    --js-par1: #0078d4;
+    --js-par2: #ffcc06;
+    
+    "charts.blue": "#57a3f8",
+    "charts.foreground": "#cccccc",
+    "charts.green": "#86cf86",
+    "charts.lines": "#c8cacc80",
+    "charts.orange": "#cd861a",
+    "charts.purple": "#ad80d7",
+    "charts.red": "#ef8773",
+    "charts.yellow": "#e0b97f",
+    
+    --js-par2: #cd861a;
+    --js-var: #3994bc;
+    */
+
+    /*
     const a = [1,2,3];
     a.push(a.shift());
     console.log(a);
@@ -210,13 +385,82 @@
     */
 
     function sample(){
+
         const a = [1,2,3];
         a.push(a.shift());
         console.log(a);
-        // >> [2,3,1];
-    
+     // >> [2,3,1];
+        let t0 = [[[true]]];
+        
+
+        const b = [1,2,3];
+        b.unshift(b.pop());
+        console.log(b);
+     // >> [3,1,2];
+
+        /*
+        let x = [[[1,2],[3,4]],[[5,6],[7,8]]];
+        
+            <p>
+                <span class="js-type">let</span>&nbsp
+                <span class="js-var">t0</span>&nbsp=&nbsp
+                <span class="js-par0">[</span>
+                <span class="js-par1">[</span>
+                <span class="js-par2">[</span>
+                <span class="js-type">true</span>
+                <span class="js-par2">]</span>
+                <span class="js-par1">]</span>
+                <span class="js-par0">]</span>;
+            </p>
+        */
         /*
         dark blue, light blue, white, magenta, green, light purple;
+
+        type
+        var
+        method
+        number
+        par0
+        par1
+        par2
+
+        <p>
+            <span class="js-type">var</span> 
+            <span class="js-var">a</span> = 
+            <span class="js-par0">[</span>
+            <span class="js-number">1</span>,
+            <span class="js-number">2</span>,
+            <span class="js-number">3</span>
+            <span class="js-par0">]</span>;
+        </p>
+        <p>
+            <span class="js-var">a</span>.
+            <span class="js-method">push</span>
+            <span class="js-par0">(</span>
+            <span class="js-var">a</span>.
+            <span class="js-method">shift</span>
+            <span class="js-par1">()</span>
+            <span class="js-par0">)</span>;
+        </p>
+        <p>
+            <span class="js-var">console</span>.
+            <span class="js-method">log</span>
+            <span class="js-par0">(</span>
+            <span class="js-var">a</span>
+            <span class="js-par0">)</span>;
+        </p>
+
+        <p>
+            <span class="js-var"></span>
+            <span class="js-var"></span>
+            <span class="js-var"></span>
+            <span class="js-var"></span>
+            <span class="js-var"></span>
+        </p>
+        
+            const a = [1,2,3];
+            a.push(a.shift());
+            console.log(a);
         */
     }
 
