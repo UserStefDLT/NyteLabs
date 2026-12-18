@@ -1,9 +1,16 @@
 /*
 Organizing all links
 
-
-
-Left on "fireworks 2"
+&copy; 2022 - 2026 | by Stéfano De La Torre 
+*/
+/* Cloud Text
+█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
+      ██████  ██████    ██    ████    ██████
+      ██        ██    ██  ██  ██  ██    ██  
+      ██████    ██    ██████  ████      ██  
+          ██    ██    ██  ██  ██  ██    ██  
+      ██████    ██    ██  ██  ██  ██    ██  
+█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█
 */
 /*
  [✓, ✗, ⋯, •]
@@ -16,6 +23,20 @@ Left on "fireworks 2"
  ─────────────── 
 */
 
+
+
+/* Log Style
+█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
+    ██                         
+    ██                         
+    ██       ████████ ████████ 
+    ██       ██    ██ ██    ██ 
+    ██       ██    ██ ██    ██ 
+    ████████ ████████ ████████ 
+                            ██ 
+                      ████████ 
+█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█
+*/
 /*
 • [Layout]
 ├─• [Basic Web]
@@ -80,6 +101,19 @@ Left on "fireworks 2"
 │ │ ├───> /lab/layout/neumorphic-recreate/
 │ │ └───> 
 │ │
+│ ├─┬─> [Gradient Border]
+│ │ ├───> /lab/btns/do-btns/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Fonts]
+│ ├─┬─> [Selected Fonts]
+│ │ ├───> /lab/fonts/selected-fonts/
+│ │ └───> 
+│ │
 │ └─┬─> []
 │   ├───> 
 │   └───> 
@@ -97,11 +131,29 @@ Left on "fireworks 2"
 ───────────────▄▀▄▀▄▀▄ Designs & Animations ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄                      ▄▀▄▀▄▀▄───────────────
 
+█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
+  ████    ██████  ██████    ██    ██████  ████  
+  ██  ██  ██      ██        ██    ██  ██  ██  ██
+  ██  ██  ██████  ██████    ██    ██████  ██  ██
+  ██  ██  ██          ██    ██        ██  ██  ██
+  ████    ██████  ██████    ██    ██████  ██  ██
+█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█
+
 • [Designs & Animations]
 ├─• [Logo]
 │ ├─┬─> [NyteLabs Logo 🌕]
 │ │ ├───> /lab/nyte/nyte-logo/
 │ │ ├───> /lab/nyte/nyte-logo/index--nds-05.html
+│ │ └───> 
+│ │
+│ ├─┬─> [NyteLabs Exp]
+│ │ ├───> /lab/nyte/nyte-exp/
+│ │ ├───> 
+│ │ └───> 
+│ │
+│ ├─┬─> [gg-ous (Stef)]
+│ │ ├───> /lab/designs/gg-ous/e-xp.html
+│ │ ├───> 
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -119,6 +171,18 @@ Left on "fireworks 2"
 │ │
 │ ├─┬─> [Sky Cards ☁️🌙☁️]
 │ │ ├───> /lab/svg/sky/sky-cards.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Card Designing] (uef-Cards)
+│ │ ├───> /lib/emotional-resilience/cards/designing.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Card BG Filter]
+│ │ ├───> /lab/cards/card-bg-filter/
+│ │ └───> 
+│ │
+│ ├─┬─> []
+│ │ ├───> 
 │ │ └───> 
 │ │
 │ ├─┬─> []
@@ -145,6 +209,34 @@ Left on "fireworks 2"
 │ │ ├───> /lab/recreate/patterns/rotating-pattern--nds-03.html
 │ │ ├───> /lab/recreate/patterns/rotating-pattern--nds-02.html
 │ │ ├───> /lab/recreate/patterns/rotating-pattern--nds-01.html
+│ │ └───> 
+│ │
+│ ├─┬─> [🌌Rotating Tiles💠] (Z Rotation)
+│ │ ├───> /lab/nds/nds-08/
+│ │ └───> 
+│ │
+│ ├─┬─> [💠Tile Patterns💫] (💠💠💠)
+│ │ ├───> /lab/building/tile-patterns-02/
+│ │ └───> 
+│ │
+│ ├─┬─> [Pulsing Sun]
+│ │ ├───> /lab/stars/pulsing-sun/
+│ │ └───> 
+│ │
+│ ├─┬─> [Tile Animation 2]
+│ │ ├───> /lab/exp/animation2/
+│ │ └───> 
+│ │
+│ ├─┬─> [Loading Circles]
+│ │ ├───> /lab/layout/loading-circles/
+│ │ └───> 
+│ │
+│ ├─┬─> [RandSphere]
+│ │ ├───> /lab/exp/randsphere/
+│ │ └───> 
+│ │
+│ ├─┬─> [sample]
+│ │ ├───> /link/
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -180,6 +272,16 @@ Left on "fireworks 2"
 │ │ ├───> /lab/building/daisy/index--nds-02.html
 │ │ └───> 
 │ │
+│ ├─┬─> [Grid Noise: Hue] (⛰️🏔️⛰️)
+│ │ ├───> /lab/grid/grid-noise/grid-hue.html
+│ │ ├───> /lab/grid/grid-noise/
+│ │ └───> 
+│ │
+│ ├─┬─> [Tailwind]
+│ │ ├───> /lab/building/tail-wind/index.html
+│ │ ├───> 
+│ │ └───> 
+│ │
 │ └─┬─> []
 │   ├───> 
 │   └───> 
@@ -187,6 +289,18 @@ Left on "fireworks 2"
 ├─• [Interaction UX/UI]
 │ ├─┬─> [Day-Night Scroll]
 │ │ ├───> /lab/svg/sky/day-night-scroll.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Intersection Observer]
+│ │ ├───> /lab/event/intersection-observer/
+│ │ └───> 
+│ │
+│ ├─┬─> [Touch Rotate]
+│ │ ├───> /lab/exp/drag-rotate/
+│ │ └───> 
+│ │
+│ ├─┬─> [Flow]
+│ │ ├───> /lab/exp/flow-arrows/index.html
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -198,6 +312,10 @@ Left on "fireworks 2"
 │ │ ├───> /lab/waves/grid-waves-05/
 │ │ └───> 
 │ │
+│ ├─┬─> [Grid Boxes, touch glow]
+│ │ ├───> /lab/exp/grid-boxes/index.html
+│ │ └───> 
+│ │
 │ └─┬─> []
 │   ├───> 
 │   └───> 
@@ -205,6 +323,15 @@ Left on "fireworks 2"
 ├─• [Terrain]
 │ ├─┬─> [Grid Smooth Noise]
 │ │ ├───> /lab/unknown/unknown-drive/grid-smooth-noise.html
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Designs]
+│ ├─┬─> [Turbulence Bubble Gradient]
+│ │ ├───> /lab/designs/gg-ous/
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -240,6 +367,24 @@ Left on "fireworks 2"
 │   ├───> 
 │   └───> 
 │
+├─• [Filters]
+│ ├─┬─> [feTurbulence]
+│ │ ├───> /lab/dev/variant-dev/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Interactive]
+│ ├─┬─> [SVG 3D Block]
+│ │ ├───> /lab/building/svg-block/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
 └─• [Type] 
   ├─┬─> [Sample]
   │ ├──> [Links]
@@ -255,6 +400,14 @@ Left on "fireworks 2"
 ───────────────▄▀▄▀▄▀▄                      ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄ Canvas / Simulations ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄                      ▄▀▄▀▄▀▄───────────────
+
+█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
+    ████    ██    ████    ██  ██    ██    ██████  
+  ██      ██  ██  ██  ██  ██  ██  ██  ██  ██      
+  ██      ██████  ██  ██  ██  ██  ██████  ██████  
+  ██      ██  ██  ██  ██  ██  ██  ██  ██      ██  
+    ████  ██  ██  ██  ██    ██    ██  ██  ██████  
+█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█
 
 [Canvas/Simulations]
 ├─• [Particles]
@@ -320,9 +473,65 @@ Left on "fireworks 2"
 │ │ ├───> /lab/unknown/unknown-drive/unknown-element--nds-01.html           [Unknown Element 01]
 │ │ └───> 
 │ │
-│ ├─┬─> [Sample]
+│ ├─┬─> [Proximity]
+│ │ ├───> /lab/particle-rules/proximity/proximity--z.html [Proximity--z]
+│ │ ├───> /lab/particle-rules/proximity/  [Proximity]
+│ │ ├───> /lab/canvas/plasma/ [Electricity]
+│ │ ├───> 
+│ │ └───> 
+│ │
+│ ├─┬─> [Particle Interaction: Touch]
+│ │ ├───> /lab/canvas/fluid/                        [Particle Interaction: Touch Base]
+│ │ ├───> /lab/canvas/fluid/index-nds-01.html       [Particle Interaction: Touch 1]
+│ │ ├───> /lab/canvas/fluid/index-nds-02.html       [Particle Interaction: Touch 2]
+│ │ ├───> /lab/canvas/rules-part/mouse-nds-05.html  [Mouse Momentum]
+│ │ ├───> /lab/canvas/rules-part/mouse-nds-01.html  [Mouse Push]
+│ │ └───> 
+│ │
+│ ├─┬─> [Interactions Rules z6]
+│ │ ├───> /lab/canvas/rules-rand/index-z.html
+│ │ ├───> /lab/canvas/rules-rand/index-z--ru-06.html
+│ │ ├───> /lab/canvas/rules-rand/index-z--ru-07.html
+│ │ ├───> /lab/canvas/rules-rand/index-z--ru-08.html
+│ │ ├───> /lab/canvas/rules-rand/index-z--ru-09.html
+│ │ ├───> 
+│ │ └───> 
+│ │
+│ ├─┬─> [Interactions Rules Part]
+│ │ ├───> /lab/canvas/rules-part/part.html
+│ │ ├───> 
+│ │ └───> 
+│ │
+│ ├─┬─> [sample]
 │ │ ├───> /link/
 │ │ ├───> 
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Night Sky] (🌌🌠🌌)
+│ ├─┬─> [Starry Background]
+│ │ ├───> /lab/stars/canvas-stars/
+│ │ ├───> /lab/stars/canvas-stars/index-for-home.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Sample]
+│ │ ├───> [Links]
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Fireworks] (🎆🎆🎆)
+│ ├─┬─> [Fireworks 2]
+│ │ ├───> /lab/canvas/fireworks/fireworks2.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Sample]
+│ │ ├───> [Links]
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -360,6 +569,25 @@ Left on "fireworks 2"
 │ │ ├───> /lab/eqs/ray-tracing-exp/index--nds-03.html   [Ray Tracing Rainbowy Color Shift]
 │ │ ├───> /lab/eqs/ray-tracing-exp/index--nds-02.html   [Ray Tracing Rainbowy]
 │ │ ├───> /lab/eqs/ray-tracing-exp/index--nds-01.html   [Ray Tracing Color Shift]
+│ │ └───> 
+│ │
+│ ├─┬─> [Ray Tracing] <dif>
+│ │ ├───> /lab/eqs/ray-tracing/simplify-nds-02.html [Ray Tracing Color Shift]
+│ │ ├───> /lab/eqs/ray-tracing/index-nds-03.html  [Ray Tracing 03]
+│ │ ├───> /lab/eqs/ray-tracing/index-nds-02.html  [Ray Tracing 02]
+│ │ └───> 
+│ │
+│ ├─┬─> [Ray Tracing Light]
+│ │ ├───> /lab/eqs/ray-tracing/simplify-rgb-nds-06.html [Ray Tracing RGB 06]
+│ │ ├───> /lab/eqs/ray-tracing/simplify-rgb-nds-05.html [Ray Tracing RGB 05]
+│ │ ├───> /lab/eqs/ray-tracing/simplify-rgb-nds-04.html [Ray Tracing RGB 04]
+│ │ ├───> /lab/eqs/ray-tracing/simplify-rgb.html  [Ray Tracing RGB]
+│ │ └───> 
+│ │
+│ ├─┬─> [Ripples]
+│ │ ├───> /lab/eqs/two-ripples/ [Two Ripples]
+│ │ ├───> /lab/eqs/exp/ [Ripples Experiment]
+│ │ ├───> /lab/eqs/wave-field/index.html [Wave Ripples]
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -528,6 +756,20 @@ Left on "fireworks 2"
 │   ├───> 
 │   └───> 
 │
+├─• [Fluid Grid]
+│ ├─┬─> [Fluid Grid] {:spread}
+│ │ ├───> /lab/particle-rules/fluid-grid-02/
+│ │ ├───> /lab/particle-rules/fluid-grid/fluid-grid.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Fluid Grid] {:draw}
+│ │ ├───> /lab/particle-rules/fluid-grid/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
 ├─• [Perspective]
 │ ├─┬─> [Perspective View]
 │ │ ├───> /lab/canvas/view-p/axis-view.html
@@ -535,6 +777,83 @@ Left on "fireworks 2"
 │ │
 │ ├─┬─> [Sphr]
 │ │ ├───> /lab/spheres/sphr/index.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Axis Rotation]
+│ │ ├───> /lab/particle-rules/axis-rotation/axis-cube.html [Axis Cube Rotation]
+│ │ ├───> /lab/particle-rules/axis-rotation/axis-2.html   [Axis Rotation]
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Orbit?]
+│ ├─┬─> [Rainbow Road]
+│ │ ├───> /lab/particle-rules/path/
+│ │ └───> 
+│ │
+│ ├─┬─> [Gravity Crown]
+│ │ ├───> /lab/particle-rules/gravity/
+│ │ └───> 
+│ │
+│ ├─┬─> [sample]
+│ │ ├───> /link/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [type]
+│ ├─┬─> [sample]
+│ │ ├───> /link/
+│ │ └───> 
+│ │
+│ ├─┬─> [sample]
+│ │ ├───> /link/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Draw]
+│ ├─┬─> [Fluid]
+│ │ ├───> /lab/particle-rules/fluid/
+│ │ └───> 
+│ │
+│ ├─┬─> [Mouse Move]
+│ │ ├───> /lab/event/mouse-move/index.html
+│ │ └───> 
+│ │
+│ ├─┬─> [TouchDraw]
+│ │ ├───> /lab/event/mouse-move/touch.html
+│ │ └───> 
+│ │
+│ ├─┬─> [sample]
+│ │ ├───> /link/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [broken or unfinished]
+│ ├─┬─> [Fluid 1] {particles to move by touch.}
+│ │ ├───> /lab/canvas/fluid/
+│ │ └───> 
+│ │
+│ ├─┬─> [Noise]
+│ │ ├───> /lab/eqs/noise-field/noise.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Cube BGs]
+│ │ ├───> /lab/cube/cube-paths/index.html
+│ │ └───> 
+│ │
+│ ├─┬─> [sample]
+│ │ ├───> /link/
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -552,6 +871,14 @@ Left on "fireworks 2"
 ───────────────▄▀▄▀▄▀▄       ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄ GAMES ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄       ▄▀▄▀▄▀▄───────────────
+
+█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
+     ████    ██      ██  ██    ██████  ██████  
+   ██      ██  ██  ██  ██  ██  ██      ██      
+   ██  ██  ██████  ██  ██  ██  ██████  ██████  
+   ██  ██  ██  ██  ██      ██  ██          ██  
+     ████  ██  ██  ██      ██  ██████  ██████  
+█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█
 
 • [[Games]]
 ├─• [Swap]
@@ -610,7 +937,7 @@ Left on "fireworks 2"
 │ │ ├───> /lab/puzzle/gear-tiles/
 │ │ └───> 
 │ │
-│ ├─┬─> [Cir-rot-lock]
+│ ├─┬─> [Rotating Lock] {Cir-rot-lock}
 │ │ ├───> /lab/puzzle/cir-rot-lock/
 │ │ └───> 
 │ │
@@ -710,8 +1037,12 @@ Left on "fireworks 2"
 │ │ ├───> /lab/games/paths/
 │ │ └───> 
 │ │
-│ ├─┬─> []
-│ │ ├───> 
+│ ├─┬─> [Player X]
+│ │ ├───> /lab/canvas/moving/
+│ │ └───> 
+│ │
+│ ├─┬─> [cube map (gb)]
+│ │ ├───> /lab/grid/gb/gb.html
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -722,12 +1053,20 @@ Left on "fireworks 2"
   ├─┬─> xo3
   │ ├──> 
   │ └──> 
+  │
+  ├─┬─> xo (CSS Only)
+  │ ├──> /lab/xo/css-only/
+  │ └──> 
+  │
   ├─┬─> xo3d
   │ ├──> /lab/xo/xo3d/
   │ └──> 
+  │
   ├─┬─> xo4
-  │ ├──> 
+  │ ├──> /lab/xo/xo4/
+  │ ├──> /lab/xo/xo4/index15.html
   │ └──> 
+  │
   └─┬─> xo5
     ├──> 
     └──> 
@@ -736,6 +1075,14 @@ Left on "fireworks 2"
 ───────────────▄▀▄▀▄▀▄      ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄ MISC ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄      ▄▀▄▀▄▀▄───────────────
+
+█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
+          ██  ██    ██  ██████    ████  
+        ██  ██  ██  ██  ██      ██      
+        ██  ██  ██  ██  ██████  ██      
+        ██      ██  ██      ██  ██      
+        ██      ██  ██  ██████    ████  
+█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█
 
 • [[Misc]]
 ├─• [Type]
@@ -805,8 +1152,8 @@ Left on "fireworks 2"
 │   └───> 
 │
 ├─• [Random]
-│ ├─┬─> []
-│ │ ├───> 
+│ ├─┬─> [Sample]
+│ │ ├───> /link/
 │ │ └───> 
 │ │
 │ ├─┬─> [Creature Randomizer]
@@ -842,8 +1189,12 @@ Left on "fireworks 2"
 │ │ ├───> /lab/random/random-number/
 │ │ └───> 
 │ │
-│ ├─┬─> Roll-C
+│ ├─┬─> [Roll-C]
 │ │ ├───> /lab/games/roll-at-c/roll.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Random Direction]
+│ │ ├───> /lab/eval/calc-eval/
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -853,6 +1204,14 @@ Left on "fireworks 2"
 ├─• [Calc]
 │ ├─┬─> [Light Reflection]
 │ │ ├───> /lab/building/wall-rough-reflection/box.html
+│ │ └───> 
+│ │
+│ ├─┬─> [Tile Value Exp]
+│ │ ├───> /lab/layout/grid-data/
+│ │ └───> 
+│ │
+│ ├─┬─> [Graph Curve]
+│ │ ├───> /lab/layout/graph-curve/index.html
 │ │ └───> 
 │ │
 │ └─┬─> []
@@ -870,6 +1229,14 @@ Left on "fireworks 2"
 ───────────────▄▀▄▀▄▀▄       ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄ OTHER ▄▀▄▀▄▀▄───────────────
 ───────────────▄▀▄▀▄▀▄       ▄▀▄▀▄▀▄───────────────
+
+█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
+    ██    ██████  ██  ██  ██████  ████    ██████  
+  ██  ██    ██    ██  ██  ██      ██  ██  ██      
+  ██  ██    ██    ██████  ██████  ████    ██████  
+  ██  ██    ██    ██  ██  ██      ██  ██      ██  
+    ██      ██    ██  ██  ██████  ██  ██  ██████  
+█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█
 
 • [[Other]]
 ├─• [Recreate from Others]
@@ -989,6 +1356,34 @@ Left on "fireworks 2"
 │   ├───> 
 │   └───> 
 │
+├─• [Type]
+│ ├─┬─> [Waveave Control]
+│ │ ├───> /lab/canvas/waveave/
+│ │ ├───> /lab/canvas/waveave/Waveave-nds-08.html
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Building]
+│ ├─┬─> [Grid Building]
+│ │ ├───> /lab/dev/build/grid.html
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+├─• [Gospel++]
+│ ├─┬─> [Underlying Emotions and Feelings]
+│ │ ├───> /lib/emotional-resilience/anger/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
 └─• [Type] 
   ├─┬─> [Sample]
   │ ├──> [Links]
@@ -998,6 +1393,29 @@ Left on "fireworks 2"
     └──> 
 */
 
+
+
+/*
+───────────────▄▀▄▀▄▀▄              ▄▀▄▀▄▀▄───────────────
+───────────────▄▀▄▀▄▀▄ Maybe Broken ▄▀▄▀▄▀▄───────────────
+───────────────▄▀▄▀▄▀▄              ▄▀▄▀▄▀▄───────────────
+├─• [Stuff]
+│ ├─┬─> [Mask SVG]
+│ │ ├───> https://userstefdlt.github.io/NyteLabs/lab/layout/mask-image/
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+└─• [Type] 
+  ├─┬─> [Sample]
+  │ ├──> [Links]
+  │ └──> 
+  └─┬─> []
+    ├──> 
+    └──> 
+*/
 
 
 /*
@@ -1017,4 +1435,22 @@ Left on "fireworks 2"
   └─┬─> []
     ├──> 
     └──> 
+*/
+
+/* Unknowns:
+
+├─• [Type]
+│ ├─┬─> [sample]
+│ │ ├───> /link/
+│ │ ├───> 
+│ │ └───> 
+│ │
+│ └─┬─> []
+│   ├───> 
+│   └───> 
+│
+
+
+
+
 */
